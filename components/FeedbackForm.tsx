@@ -34,6 +34,7 @@ export default function FeedbackForm({ t, name, day, initial, comment: c0, done:
       <p className="fb-label">{L[hover || rating] || "Star chunein"}</p>
       <label className="rf-label" htmlFor="fb-c">Kuch kehna chahenge? (optional)</label>
       <textarea id="fb-c" className="fb-text" rows={4} maxLength={500} value={comment} onChange={(e) => setComment(e.target.value)} placeholder="Kya achha laga, kya behtar ho sakta hai…" />
+      <p style={{ fontSize: 12, opacity: 0.7, marginTop: 6 }}>Aapka comment (sirf pehle naam ke saath) hamari website par dikhaya ja sakta hai.</p>
       {err && <p className="rf-err" style={{ color: "#f87171" }}>{err}</p>}
       <button className="btn gold" disabled={busy || !rating} style={{ marginTop: 16, width: "100%" }}>{busy ? "Bhej rahe hain…" : "Feedback bhejein"}</button>
     </form>);
